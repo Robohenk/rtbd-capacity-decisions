@@ -1,0 +1,4 @@
+Transport.Delete({0,1}..{*,*})
+LogAGV.Delete({0,1}..{*,*})
+LogProduct.Delete({0,1}..{*,*})
+FinishedProducts := 0

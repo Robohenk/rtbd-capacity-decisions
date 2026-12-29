@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite the paper and this software record."
+title: "From event logs to capacity decisions: reproducibility package"
+type: software
+version: "1.0.0"
+date-released: "2027-01-15"
+license: MIT
+# Authors: confirm the final author list and add ORCID iDs before the first release.
+authors:
+  - family-names: "Akyazı"
+    given-names: "Arda"
+    affiliation: "University of Twente"
+  - family-names: "Bemthuis"
+    given-names: "Rob H."
+    affiliation: "University of Twente"
+keywords: [process mining, bottleneck detection, discrete-event simulation, automated guided vehicles, event logs]
+preferred-citation:
+  type: article
+  title: "From event logs to capacity decisions: an interventional evaluation of bottleneck diagnosis in a job shop with automated guided vehicles"
+  journal: "Production & Manufacturing Research"
+  authors:
+    - family-names: "Akyazı"
+      given-names: "Arda"
+    - family-names: "Bemthuis"
+      given-names: "Rob H."
+  status: submitted

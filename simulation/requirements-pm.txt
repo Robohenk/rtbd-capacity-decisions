@@ -1,0 +1,6 @@
+# Process mining layer (pmlab.py). Versions tested with release 2404.5.
+# pm4py is AGPL-3.0: fine for academic use and an open replication package.
+pm4py==2.7.23.18
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1

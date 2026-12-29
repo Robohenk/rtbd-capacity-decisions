@@ -1,0 +1,16 @@
+method,true_best,Painting,Transport,Welding
+active_period,Drilling,21,0,64
+active_period,Painting,2,0,8
+active_period,Transport,2,19,19
+pm_mean_waiting_time,Drilling,1,0,84
+pm_mean_waiting_time,Painting,0,0,10
+pm_mean_waiting_time,Transport,2,32,6
+queue_length,Drilling,1,0,84
+queue_length,Painting,0,0,10
+queue_length,Transport,0,40,0
+rtbd,Drilling,2,0,83
+rtbd,Painting,0,0,10
+rtbd,Transport,0,38,2
+utilization,Drilling,0,0,85
+utilization,Painting,0,0,10
+utilization,Transport,0,0,40

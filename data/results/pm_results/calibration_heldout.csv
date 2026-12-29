@@ -1,0 +1,21 @@
+split,family,params,theta_U,eps_U,theta_Q,theta_TR,pi_cut,train_regret,test_regret,train_hit_set,test_hit_set,n_test
+replications 1-2 -> 3-5,replications,tuned,0.95,0.02,0.5,2.0,0.3,1.0925925925925926,0.7901234567901234,1.0,1.0,81
+replications 1-2 -> 3-5,replications,default,0.9,0.02,1.0,5.0,0.5,2.425925925925926,1.2345679012345678,1.0,1.0,81
+leave dispatching rule 1 out,dispatching,tuned,0.95,0.02,0.5,2.0,0.3,0.8666666666666667,1.0,1.0,1.0,45
+leave dispatching rule 1 out,dispatching,default,0.9,0.02,1.0,5.0,0.5,1.6888888888888889,1.7555555555555555,1.0,1.0,45
+leave dispatching rule 2 out,dispatching,tuned,0.95,0.02,0.5,5.0,0.3,1.0555555555555556,1.4444444444444444,1.0,1.0,45
+leave dispatching rule 2 out,dispatching,default,0.9,0.02,1.0,5.0,0.5,1.6888888888888889,1.7555555555555555,1.0,1.0,45
+leave dispatching rule 3 out,dispatching,tuned,0.95,0.02,0.5,2.0,0.3,0.8,1.1333333333333333,1.0,1.0,45
+leave dispatching rule 3 out,dispatching,default,0.9,0.02,1.0,5.0,0.5,1.7555555555555555,1.6222222222222222,1.0,1.0,45
+leave fleet size 4 out,fleet,tuned,0.95,0.02,0.5,2.0,0.3,1.2555555555555555,0.2222222222222222,1.0,1.0,45
+leave fleet size 4 out,fleet,default,0.9,0.02,1.0,5.0,0.5,2.3666666666666667,0.4,1.0,1.0,45
+leave fleet size 5 out,fleet,tuned,0.95,0.05,0.5,2.0,0.3,0.6666666666666666,1.6,1.0,1.0,45
+leave fleet size 5 out,fleet,default,0.9,0.02,1.0,5.0,0.5,1.1666666666666667,2.8,1.0,1.0,45
+leave fleet size 6 out,fleet,tuned,0.95,0.02,0.5,2.0,0.3,0.7555555555555555,1.2222222222222223,1.0,1.0,45
+leave fleet size 6 out,fleet,default,0.9,0.02,1.0,5.0,0.5,1.6,1.9333333333333333,1.0,1.0,45
+leave driving direction 1 out,driving,tuned,0.95,0.02,0.5,2.0,0.3,1.1,0.5333333333333333,1.0,1.0,45
+leave driving direction 1 out,driving,default,0.9,0.02,1.0,5.0,0.5,1.8888888888888888,1.3555555555555556,1.0,1.0,45
+leave driving direction 2 out,driving,tuned,0.95,0.02,0.5,2.0,0.3,0.6888888888888889,1.3555555555555556,1.0,1.0,45
+leave driving direction 2 out,driving,default,0.9,0.02,1.0,5.0,0.5,1.6444444444444444,1.8444444444444446,1.0,1.0,45
+leave driving direction 3 out,driving,tuned,0.95,0.02,0.5,2.0,0.3,0.9444444444444444,0.8444444444444444,1.0,1.0,45
+leave driving direction 3 out,driving,default,0.9,0.02,1.0,5.0,0.5,1.6,1.9333333333333333,1.0,1.0,45

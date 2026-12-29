@@ -1,0 +1,7 @@
+# Analysis and paper (any OS). Versions as used for the published results.
+pm4py==2.7.23.18
+pandas==3.0.5
+numpy==2.5.3
+scipy==1.18.1
+# Re-simulation only (Windows with Siemens Plant Simulation 2404)
+pywin32>=306; sys_platform=="win32"

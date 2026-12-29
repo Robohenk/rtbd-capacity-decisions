@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+!data/raw/README.md
+data/raw_resimulated/
+paper/main.pdf
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.fls
+paper/*.fdb_latexmk
+paper/results.tex
+paper/figdata/

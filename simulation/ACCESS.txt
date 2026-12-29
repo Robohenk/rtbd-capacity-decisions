@@ -1,0 +1,40 @@
+RTBD 2404.3    |    Model access and the old library dialog
+
+The old Tools.ExperimentManager library version 13.0.5 and its toolbar item
+are absent from the bundled models. No encrypted method was edited. Other
+libraries, including the shared DistributedSimulation objects, are retained.
+The JobShop processing logic is unchanged. EndSim skips native file output
+when isComputerAccessPermitted is false.
+
+By default the runner requests Siemens session trust before opening one
+verified model per dedicated COM session. This permits broader computer
+access than the three export files. Do not load any other model in that window.
+The runner checks the pinned package design digest and each model's hash.
+It does not request automatic trust for native overrides. The trust request
+is cleared after closing the model, then the dedicated session quits. No
+global preferences, registry settings or saved model permissions are edited.
+The previous controller cleared trust immediately after loading. The earlier
+log did not establish whether that was why access was still blocked.
+
+To avoid automatically requesting trust, launch from PowerShell in this folder:
+    $env:RTBD_ACCESS = 'manual'
+    .\02_Pilot.cmd
+
+There are two possible export paths.
+1. Native. EndSim writes the known three tab-separated files.
+2. Restricted. EndSim returns before any file operation. Python waits for the
+   24-hour stop and reads LogProduct and LogAGV in groups of up to 128 rows
+   through the existing COM session. Python reads the actual counters and
+   station statistics separately, and adds design targets. It serializes
+   timestamps using the template epoch (2019-04-18) and 0.1 ms resolution.
+   These are reconstructed tab-separated exports. This mode requires COM.
+Both paths use %USERPROFILE%\RTBD_spool_2404_2 for staging, perform the same
+validations, and record export_mode in each receipt. The account running
+Python must be able to write to its own profile.
+
+The offline COM test uses a test double with the supplied rows and counters.
+The SimTalk query itself, native model loading and COM behavior remain to be
+tested in Plant Simulation 2404 build 2998. If an Incorrect Methods dialog
+appears, check the exact model path in the console and keep a screenshot.
+If another error occurs, preserve its full text and the latest .log file in
+%USERPROFILE%\RTBD_Study_2404_3. A pending or partial triplet is not accepted.

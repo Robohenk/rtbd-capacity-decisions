@@ -1,0 +1,16 @@
+var unitAGV: object
+var idx: integer
+EventController.AbsTimeFormat := true
+-- Python supplies ExpTotalAGV, ExpDirection and ExpAllocation before start.
+TotalAGV := ExpTotalAGV + 0
+DropDownListDirection.Value := ExpDirection
+DropDownListAGV.Value := ExpAllocation
+for idx := 1 to TotalAGV loop
+    unitAGV := .MUs.AGV.Create(Track,Track.Length-.MUs.AGV.Length*idx)
+    unitAGV.setAttribute("Identifier",to_str("AGV",idx))
+    DriveAGV(unitAGV)
+next
+wait 28800
+Painting.Machine.Failed := true
+wait 1800
+Painting.Machine.Failed := false

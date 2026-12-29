@@ -1,0 +1,74 @@
+var basePath, stem: string
+var attempt: integer
+var summaryTab: table[string,string]
+if not isComputerAccessPermitted then
+    return
+end
+if LogProduct.YDim = 0 then
+    return
+end
+basePath := to_str(getenv("USERPROFILE"),chr(92),"RTBD_spool_2404_2",chr(92),"L03_low_Drilling_faster_",ExpTotalAGV,ExpDirection,ExpAllocation,"_v",EventController.RandomNumbersVariant)
+attempt := 1
+stem := to_str(basePath,"_n",attempt)
+while existsFile(stem+"_product.txt") or existsFile(stem+"_agv.txt") or existsFile(stem+"_kpi.txt") loop
+    attempt := attempt + 1
+    stem := to_str(basePath,"_n",attempt)
+end
+LogProduct.writeFile(stem+"_product.txt")
+LogAGV.writeFile(stem+"_agv.txt")
+summaryTab.create
+summaryTab[1,1] := "arm"
+summaryTab[2,1] := to_str("L03_low_Drilling_faster")
+summaryTab[1,2] := "baseFleet"
+summaryTab[2,2] := to_str(ExpTotalAGV)
+summaryTab[1,3] := "direction"
+summaryTab[2,3] := to_str(DropDownListDirection.Value)
+summaryTab[1,4] := "allocation"
+summaryTab[2,4] := to_str(DropDownListAGV.Value)
+summaryTab[1,5] := "fleet"
+summaryTab[2,5] := to_str(TotalAGV)
+summaryTab[1,6] := "variant"
+summaryTab[2,6] := to_str(EventController.RandomNumbersVariant)
+summaryTab[1,7] := "seconds"
+summaryTab[2,7] := to_str(round(EventController.SimTime))
+summaryTab[1,8] := "departed"
+summaryTab[2,8] := to_str(Drain.StatNumIn)
+summaryTab[1,9] := "onTrack"
+summaryTab[2,9] := to_str(Track.NumMU)
+summaryTab[1,10] := "completed"
+summaryTab[2,10] := to_str(FinishedProducts)
+summaryTab[1,11] := "productRows"
+summaryTab[2,11] := to_str(LogProduct.YDim)
+summaryTab[1,12] := "vehicleRows"
+summaryTab[2,12] := to_str(LogAGV.YDim)
+summaryTab[1,13] := "targetSpeed"
+summaryTab[2,13] := to_str(1)
+summaryTab[1,14] := "targetMeanInterval"
+summaryTab[2,14] := to_str(66.6666667)
+summaryTab[1,15] := "plannedStopSeconds"
+summaryTab[2,15] := to_str(0)
+summaryTab[1,16] := "SawingWork"
+summaryTab[2,16] := to_str(Sawing.Machine.StatWorkingPortion)
+summaryTab[1,17] := "SawingFail"
+summaryTab[2,17] := to_str(Sawing.Machine.StatFailPortion)
+summaryTab[1,18] := "SawingTargetMean"
+summaryTab[2,18] := to_str(60)
+summaryTab[1,19] := "DrillingWork"
+summaryTab[2,19] := to_str(Drilling.Machine.StatWorkingPortion)
+summaryTab[1,20] := "DrillingFail"
+summaryTab[2,20] := to_str(Drilling.Machine.StatFailPortion)
+summaryTab[1,21] := "DrillingTargetMean"
+summaryTab[2,21] := to_str(54.0)
+summaryTab[1,22] := "WeldingWork"
+summaryTab[2,22] := to_str(Welding.Machine.StatWorkingPortion)
+summaryTab[1,23] := "WeldingFail"
+summaryTab[2,23] := to_str(Welding.Machine.StatFailPortion)
+summaryTab[1,24] := "WeldingTargetMean"
+summaryTab[2,24] := to_str(60)
+summaryTab[1,25] := "PaintingWork"
+summaryTab[2,25] := to_str(Painting.Machine.StatWorkingPortion)
+summaryTab[1,26] := "PaintingFail"
+summaryTab[2,26] := to_str(Painting.Machine.StatFailPortion)
+summaryTab[1,27] := "PaintingTargetMean"
+summaryTab[2,27] := to_str(60)
+summaryTab.writeFile(stem+"_kpi.txt")

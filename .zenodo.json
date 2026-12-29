@@ -1,0 +1,14 @@
+{
+  "title": "From event logs to capacity decisions: reproducibility package (models, code, data)",
+  "upload_type": "software",
+  "description": "Plant Simulation models, simulation controller, process mining analysis (RTBD and baselines), processed results of 3,360 simulation runs and LaTeX sources for the paper 'From event logs to capacity decisions: an interventional evaluation of bottleneck diagnosis in a job shop with automated guided vehicles'. One-click reproduction via REPRODUCE.cmd / reproduce.sh. The raw logs of all runs are in a separate Zenodo record (see data/raw/README.md).",
+  "creators": [
+    {"name": "Akyazı, Arda", "affiliation": "University of Twente"},
+    {"name": "Bemthuis, Rob H.", "affiliation": "University of Twente"}
+  ],
+  "license": "MIT",
+  "keywords": ["process mining", "bottleneck detection", "discrete-event simulation", "automated guided vehicles", "event logs", "manufacturing"],
+  "related_identifiers": [
+    {"identifier": "10.4121/12708839", "relation": "isDerivedFrom", "scheme": "doi"}
+  ]
+}

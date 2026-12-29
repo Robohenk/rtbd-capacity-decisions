@@ -1,0 +1,21 @@
+﻿run,product_type,completed,activity_starts,cases
+P00_pilot_412_v1,Console,0,Arrival > Transport,34
+P00_pilot_412_v1,Console,0,Arrival > Transport > Welding > Transport,38
+P00_pilot_412_v1,Console,0,Arrival > Transport > Welding > Transport > Painting > Transport,35
+P00_pilot_412_v1,Console,0,Arrival > Transport > Welding > Transport > Painting > Transport > Drilling > Transport,41
+P00_pilot_412_v1,Console,1,Arrival > Transport > Welding > Transport > Painting > Transport > Drilling > Transport > Drain,380
+P00_pilot_412_v1,Helicopter,0,Arrival > Transport,40
+P00_pilot_412_v1,Helicopter,0,Arrival > Transport > Welding > Transport,42
+P00_pilot_412_v1,Helicopter,0,Arrival > Transport > Welding > Transport > Sawing,1
+P00_pilot_412_v1,Helicopter,0,Arrival > Transport > Welding > Transport > Sawing > Transport,31
+P00_pilot_412_v1,Helicopter,0,Arrival > Transport > Welding > Transport > Sawing > Transport > Painting > Transport,23
+P00_pilot_412_v1,Helicopter,1,Arrival > Transport > Welding > Transport > Sawing > Transport > Painting > Transport > Drain,357
+P00_pilot_412_v1,Robot,0,Arrival > Transport,41
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing,1
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing > Transport,24
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing > Transport > Drilling,2
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing > Transport > Drilling > Transport,28
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing > Transport > Drilling > Transport > Welding > Transport,24
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing > Transport > Drilling > Transport > Welding > Transport > Painting,1
+P00_pilot_412_v1,Robot,0,Arrival > Transport > Sawing > Transport > Drilling > Transport > Welding > Transport > Painting > Transport,24
+P00_pilot_412_v1,Robot,1,Arrival > Transport > Sawing > Transport > Drilling > Transport > Welding > Transport > Painting > Transport > Drain,282

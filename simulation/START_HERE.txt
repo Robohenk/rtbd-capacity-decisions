@@ -1,0 +1,37 @@
+RTBD 2404.6.1   |    one-click campaign + process mining + reviewer-requested experiments
+
+WHAT'S NEW IN 2404.6 (details: CHANGES_2404_6.md)
+- 7 new conditions (765 runs): corrected dispatching rule (X01) and a non-critical load level
+  (demand -10%) crossed with every intervention (L01-L06). Existing runs remain valid.
+- Stronger evaluation: set-valued ground truth, trivial baselines, permutation tests with Holm
+  correction, nested calibration, CRN checks, log-noise robustness.
+- If 2404.5's 00_RUN_ALL.cmd is still running, you may let it finish or stop it. Then run
+  00_RUN_ALL.cmd from THIS folder: it skips all accepted runs and adds the new ones.
+
+EARLIER (2404.5; details: CHANGES_2404_5.md, PROCESS_MINING.md)
+- Fixes the P02_stop_633_v1 rejection (pickup at the source). That run is recovered from disk.
+- 00_RUN_ALL.cmd runs everything end to end: all simulations, verification, provenance and
+  process mining. Restart-safe. Rejected runs are kept and do not stop the campaign.
+- Process mining in Python (pmlab.py): measurement validity, waiting-time decomposition,
+  baselines, decision validity against intervention outcomes, ablations, held-out thresholds.
+- Finding: the 2019 "longest waiting AGV" rule has a dispatch defect (see CHANGES_2404_5.md).
+- The 24 .spp models are byte-identical to 2404.2 to 2404.4. Keep the SAME results folder:
+  %USERPROFILE%\RTBD_Study_2404_3
+
+STEPS
+1. Let the running 03_Controls.cmd finish. It will end with exit code 3 because of
+   P02_stop_633_v1. That is expected. (Or close it and Siemens. Nothing accepted is lost.)
+2. Extract this ZIP to a fresh folder, e.g. %USERPROFILE%\RTBD\RTBD_Lab_2404_6
+3. Set Windows power settings so the PC does not sleep. Close other Plant Simulation windows.
+4. Double-click 00_RUN_ALL.cmd. That is the only click needed.
+   It recovers P02_stop_633_v1, skips every run already accepted, then runs the remaining
+   controls, the preflight runs, all 3,330 study runs, the reports and process mining.
+   Expect about one day (20-50 s per run). If interrupted, double-click it again.
+5. When it ends, open in the results folder:
+     pm_results\SUMMARY.md      process mining and decision-validity headline tables
+     reports\runs.csv, paired.csv, contrasts.csv, decisions.csv
+     provenance.json            versions and hashes for the replication package
+   "Finished with some rejected runs" means: send rejected\*\error.txt. The raw data is safe,
+   and a later fix is applied with  .\run.cmd recover  and  06_ProcessMining.cmd  (no Siemens).
+
+The older launchers 02_Pilot, 03_Controls, 04_Preflight and 05_Study still work for stage-by-stage use.
